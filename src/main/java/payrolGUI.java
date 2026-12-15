@@ -237,10 +237,10 @@ txtNet.setText("");// TODO add your handling code here:
     }//GEN-LAST:event_btnClearActionPerformed
 
     private void btnCalculateActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCalculateActionPerformed
-double salary = Double.parseDouble(txtSalary.getText());
-double tax = salary * 0.15;
-double pension = salary * 0.05;
-double netsalary = salary - tax - pension;
+double salary = Double.parseDouble(txtSalary.getText());//a salary is retrieved from the txtSalary text area and converted to a double data type using Double.parseDouble(). This allows for mathematical operations to be performed on the salary value.
+double tax = salary * 0.20;//the tax is calculated by multiplying the salary by 0.20 (20%). This assumes that the tax rate is fixed at 20% of the salary.
+double pension = salary * 0.20;//the pension is calculated by multiplying the salary by 0.20 (20%). This assumes that the pension rate is fixed at 20% of the salary.
+double netsalary = salary - tax - pension;//the net salary is calculated by subtracting the tax and pension from the salary.
 txtNet.setText(String.valueOf(tax));
 txtPension.setText(String.valueOf(pension));
 txtNet.setText(String.valueOf(netsalary));
